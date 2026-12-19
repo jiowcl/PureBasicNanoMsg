@@ -10,14 +10,14 @@ Nanomsg/NNG Wrapper for PureBasic Programming Language.
 
 ## Environment  
 
-- Windows 7 above (recommend)  
-- PureBasic 6.0 above (recommend)  
+- Windows 7 above (recommend) / Ubuntu 26.04  
+- PureBasic 6.50 above (recommend)  
 - [Nanomsg](https://github.com/nanomsg/nanomsg)  
 - [NNG](https://github.com/nanomsg/nng)  
 
 ## How to Build  
 
-Building requires PureBasic Compiler and test under Windows 11.  
+Building requires PureBasic Compiler and test under Windows 10/11 or Linux (Ubuntu 26.04).  
 Module features require PureBasic 5.20 and above.  
 
 Bundled runtime: `PureBasicNanoMsg/Library/x64/nanomsg.dll` (x64 only).
@@ -196,6 +196,8 @@ Input()
 CloseConsole()
 DllClose()
 ```
+
+On Linux (Ubuntu), you must change the compiler option "Executable format" to "Console" to see the output.  
 
 More samples under `PureBasicNanoMsg/Example`:
 

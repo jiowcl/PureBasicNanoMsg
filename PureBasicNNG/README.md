@@ -10,13 +10,13 @@ nanomsg is no longer maintained; new projects should prefer NNG. The two wrapper
 
 ## Environment
 
-- Windows 7 above (recommend)
-- PureBasic 6.0 above (recommend)
-- [NNG](https://github.com/nanomsg/nng)
+- Windows 7 above (recommend) / Ubuntu 26.04  
+- PureBasic 6.50 above (recommend)  
+- [NNG](https://github.com/nanomsg/nng)  
 
 ## How to Build
 
-Building requires PureBasic Compiler and test under Windows 10.  
+Building requires PureBasic Compiler and test under Windows 10/11 or Linux (Ubuntu 26.04).  
 Module features require PureBasic 5.20 and above.
 
 Bundled runtime: `Library/x64/nng.dll` (x64 only).
@@ -106,6 +106,8 @@ If recvRc >= 0
   PrintN(PeekS(*lpszBuffer, recvRc, #PB_Ascii))
 EndIf
 ```
+
+On Linux (Ubuntu), you must change the compiler option "Executable format" to "Console" to see the output.  
 
 More samples under `Example`:
 
